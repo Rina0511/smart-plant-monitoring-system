@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "900621627422",
+    "firebase_url": "https://smart-plant-monitoring-s-b6ded-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-plant-monitoring-s-b6ded",
+    "storage_bucket": "smart-plant-monitoring-s-b6ded.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900621627422:android:78cc50b12c175317d3be0f",
+        "android_client_info": {
+          "package_name": "com.example.smart_plant_monitoring_system2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbp_lAEZZDrGxlTF92tszjdxvxurWSbqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
